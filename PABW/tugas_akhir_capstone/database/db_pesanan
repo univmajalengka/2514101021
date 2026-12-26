@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS db_wisata_prambanan;
+USE db_wisata_prambanan;
+
+CREATE TABLE IF NOT EXISTS pesanan (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    nama_pemesan VARCHAR(100) NOT NULL,
+    no_hp VARCHAR(20) NOT NULL,
+    nama_paket VARCHAR(100) NOT NULL DEFAULT 'Paket Wisata Candi Prambanan',
+    tanggal_pesan DATE NOT NULL,
+    jumlah_hari INT(11) NOT NULL,
+    jumlah_peserta INT(11) NOT NULL,
+    penginapan ENUM('Y', 'N') NOT NULL DEFAULT 'N',
+    transportasi ENUM('Y', 'N') NOT NULL DEFAULT 'N',
+    makanan ENUM('Y', 'N') NOT NULL DEFAULT 'N',
+    harga_paket INT(11) NOT NULL,
+    total_tagihan INT(11) NOT NULL,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
