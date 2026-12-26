@@ -2,7 +2,7 @@
 * **Nama:** Hafiz Suwarman
 * **NPM:** 2514101021
 * **Program Studi:** Informatika
-* **Fakultas:** Fakultas Teknik
+* **Fakultas:** Teknik
 * **Universitas Majalengka**
 
 
